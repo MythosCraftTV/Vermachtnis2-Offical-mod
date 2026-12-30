@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "three_lives",
+  "version": "${version}",
+  "name": "Three Lives",
+  "description": "3 Leben, Kampf-Timer, Downed-State, Kopfgeld und Duelle.",
+  "authors": ["Du"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.threelives.ThreeLivesMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
